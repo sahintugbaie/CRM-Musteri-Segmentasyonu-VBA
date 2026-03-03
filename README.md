@@ -1,5 +1,4 @@
 # CRM-Musteri-Segmentasyonu-VBA
-# CRM Müşteri Segmentasyonu ve Karar Destek Modeli (VBA)
 
 Bu proje, Kaggle üzerinden temin edilen gerçek dünya verileri kullanılarak, bir işletmenin müşteri kitlesini anlamlandırmak ve pazarlama stratejilerine veri desteği sağlamak amacıyla geliştirilmiştir.
 
